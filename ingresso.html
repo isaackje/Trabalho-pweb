@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ingressos – FIFA World Cup 2026</title>
+</head>
+<body>
+
+  <header>
+    <h1>FIFA World Cup 2026 – Portal Informativo</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Abertura</a></li>
+        <li><a href="sedes.html">Cidades e Estadios</a></li>
+        <li><a href="grupos.html">Grupos</a></li>
+        <li><a href="ingresso.html">Ingressos</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <hr>
+
+  <main>
+
+    <h2>Quero Assistir! – Pre-Cadastro para Ingressos</h2>
+    <p>
+      Realize seu pré-cadastro para ter acesso prioritário a compra de ingressos da
+      <abbr title="Fédération Internationale de Football Association">FIFA</abbr>
+      World Cup 2026! Preencha o formulário abaixo com seus dados.
+    </p>
+
+    <aside>
+      <h3>Informações Importantes</h3>
+      <ul>
+        <li>O pré-cadastro nao garante a compra do ingresso, apenas prioridade no acesso.</li>
+        <li>Os ingressos serao vendidos em lotes a partir de
+          <time datetime="2025-09-01">setembro de 2025</time>.
+        </li>
+        <li>Cada CPF pode cadastrar no maximo 4 ingressos por jogo.</li>
+        <li>O uso do <abbr title="Video Assistant Referee">VAR</abbr> sera comunicado
+        ao público presente nos estádios em tempo real.</li>
+        <li>Verificações da
+          <abbr title="Confederacao Sul-Americana de Futebol">CONMEBOL</abbr>
+          poderão ser exigidas para torcedores sul-americanos.</li>
+      </ul>
+    </aside>
+
+    <section>
+      <h3>Formulário de Pré-Cadastro</h3>
+
+      <form action="#" method="post">
+
+        <fieldset>
+          <legend>Dados Pessoais</legend>
+
+          <p>
+            <label for="nome">Nome Completo: *</label><br>
+            <input
+              type="text"
+              id="nome"
+              name="nome"
+              placeholder="Digite seu nome completo"
+              required
+              size="40"
+            >
+          </p>
+
+          <p>
+            <label for="email">E-mail: *</label><br>
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="seuemail@exemplo.com"
+              required
+              size="40"
+            >
+          </p>
+
+          <p>
+            <label for="cpf">CPF: *</label><br>
+            <input
+              type="text"
+              id="cpf"
+              name="cpf"
+              placeholder="000.000.000-00"
+              required
+              size="20"
+            >
+          </p>
+
+          <p>
+            <label for="telefone">Telefone:</label><br>
+            <input
+              type="tel"
+              id="telefone"
+              name="telefone"
+              placeholder="+55 (00) 00000-0000"
+              size="25"
+            >
+          </p>
+
+          <p>
+            <label for="nascimento">Data de Nascimento: *</label><br>
+            <input
+              type="date"
+              id="nascimento"
+              name="nascimento"
+              required
+            >
+          </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Preferências de Ingresso</legend>
+
+          <p>
+            <label for="selecao">Selecao que voce torce: *</label><br>
+            <select id="selecao" name="selecao" required>
+              <option value="">-- Escolha sua seleção --</option>
+              <optgroup label="America do Sul">
+                <option value="brasil">&#127463;&#127479; Brasil</option>
+                <option value="argentina">&#127462;&#127479; Argentina</option>
+                <option value="uruguai">&#127482;&#127486; Uruguai</option>
+                <option value="colombia">&#127464;&#127476; Colombia</option>
+                <option value="equador">&#127466;&#127464; Equador</option>
+                <option value="paraguai">&#127477;&#127486; Paraguai</option>
+                <option value="chile">&#127464;&#127473; Chile</option>
+                <option value="peru">&#127477;&#127466; Peru</option>
+                <option value="venezuela">&#127483;&#127466; Venezuela</option>
+                <option value="bolivia">&#127463;&#127476; Bolivia</option>
+              </optgroup>
+              <optgroup label="America do Norte e Central">
+                <option value="eua">&#127482;&#127480; Estados Unidos</option>
+                <option value="mexico">&#127474;&#127485; Mexico</option>
+                <option value="canada">&#127464;&#127462; Canada</option>
+                <option value="costa-rica">&#127464;&#127479; Costa Rica</option>
+                <option value="honduras">&#127469;&#127475; Honduras</option>
+                <option value="haiti">&#127469;&#127481; Haiti</option>
+              </optgroup>
+              <optgroup label="Europa">
+                <option value="franca">&#127467;&#127479; Franca</option>
+                <option value="alemanha">&#127465;&#127466; Alemanha</option>
+                <option value="espanha">&#127466;&#127480; Espanha</option>
+                <option value="portugal">&#127477;&#127481; Portugal</option>
+                <option value="inglaterra">&#127988;&#917607;&#917602;&#917605;&#917614;&#917607;&#917600; Inglaterra</option>
+                <option value="italia">&#127470;&#127481; Italia</option>
+                <option value="belgica">&#127463;&#127466; Belgica</option>
+                <option value="holanda">&#127475;&#127473; Holanda</option>
+                <option value="escocia">&#127988;&#917607;&#917602;&#917619;&#917603;&#917620;&#917607;&#917600; Escocia</option>
+              </optgroup>
+              <optgroup label="Africa">
+                <option value="marrocos">&#127474;&#127462; Marrocos</option>
+                <option value="senegal">&#127480;&#127475; Senegal</option>
+                <option value="nigeria">&#127475;&#127468; Nigeria</option>
+                <option value="egito">&#127466;&#127468; Egito</option>
+              </optgroup>
+              <optgroup label="Asia e Oceania">
+                <option value="japao">&#127471;&#127477; Japao</option>
+                <option value="coreia">&#127472;&#127479; Coreia do Sul</option>
+                <option value="australia">&#127462;&#127482; Australia</option>
+                <option value="arabia">&#127480;&#127462; Arabia Saudita</option>
+              </optgroup>
+              <option value="outra">Outra seleção</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="quantidade">Quantidade de Ingressos: *</label><br>
+            <input
+              type="number"
+              id="quantidade"
+              name="quantidade"
+              min="1"
+              max="4"
+              value="1"
+              required
+            >
+            <small>(Máximo de 4 ingressos por pessoa)</small>
+          </p>
+
+          <p>
+            <label for="fase">Fase do torneio de interesse: *</label><br>
+            <select id="fase" name="fase" required>
+              <option value="">-- Escolha a fase --</option>
+              <option value="grupos">Fase de Grupos</option>
+              <option value="oitavas">Oitavas de Final</option>
+              <option value="quartas">Quartas de Final</option>
+              <option value="semi">Semifinal</option>
+              <option value="terceiro">Disputa do 3o Lugar</option>
+              <option value="final">Grande Final</option>
+            </select>
+          </p>
+
+          <p>
+            <label for="cidade">Cidade-sede preferida:</label><br>
+            <select id="cidade" name="cidade">
+              <option value="">-- Escolha a cidade --</option>
+              <option value="nova-york">Nova York / Nova Jersey (EUA)</option>
+              <option value="dallas">Dallas (EUA)</option>
+              <option value="seattle">Seattle (EUA)</option>
+              <option value="boston">Boston (EUA)</option>
+              <option value="cidade-mexico">Cidade do Mexico (Mexico)</option>
+              <option value="vancouver">Vancouver (Canada)</option>
+            </select>
+          </p>
+        </fieldset>
+
+        <br>
+
+        <fieldset>
+          <legend>Informações Adicionais</legend>
+
+          <p>
+            <label for="pais">País de residência:</label><br>
+            <input
+              type="text"
+              id="pais"
+              name="pais"
+              placeholder="Ex: Brasil"
+              size="30"
+            >
+          </p>
+
+          <p>
+            <input type="checkbox" id="termos" name="termos" required>
+            <label for="termos">
+              Li e aceito os
+              <a href="https://www.fifa.com/legal/terms-of-service" target="_blank" rel="noopener noreferrer">
+                Termos de Uso da FIFA
+              </a>
+              e a Politica de Privacidade. *
+            </label>
+          </p>
+
+        <br>
+        <p>* Campos obrigatórios</p>
+
+        <p>
+          <input type="submit" value="Realizar Pre-Cadastro">
+          <input type="reset" value="Limpar Formulario">
+        </p>
+
+      </form>
+    </section>
+
+  </main>
+
+  <hr>
+
+  <footer>
+    <p>&copy; 2026 FIFA World Cup – Portal Informativo. Todos os direitos reservados.</p>
+    <p>
+      Acesse o site oficial:
+      <a href="https://www.fifa.com" target="_blank" rel="noopener noreferrer">www.fifa.com</a>
+    </p>
+    <p>Desenvolvido por: <strong>Isaac Gabriel</strong></p>
+  </footer>
+
+</body>
+</html>
